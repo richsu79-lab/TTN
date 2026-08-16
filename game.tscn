@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://elst0xn32iil"]
+
+[ext_resource type="PackedScene" uid="uid://b4d1k4i0awvd1" path="res://Scenes/background.tscn" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://crev2inf1u6xe" path="res://Scenes/main_menu.tscn" id="2_e2o6t"]
+
+[node name="Game" type="Node2D" unique_id=1811399955]
+
+[node name="Background" parent="." unique_id=1004480744 instance=ExtResource("1_80nbo")]
+position = Vector2(4, -1)
+
+[node name="Main menu" parent="." unique_id=609402488 instance=ExtResource("2_e2o6t")]
+offset_left = -24.0
+offset_top = 4.0
+offset_right = -24.0
+offset_bottom = 4.0

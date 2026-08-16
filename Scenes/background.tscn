@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b4d1k4i0awvd1"]
+
+[ext_resource type="Texture2D" uid="uid://bof68844mojsf" path="res://Asset/Sprites/Main.png" id="1_oabld"]
+
+[node name="Background" type="Node2D" unique_id=1004480744]
+
+[node name="Main" type="Sprite2D" parent="." unique_id=2042089273]
+position = Vector2(-8.392334e-05, 0.4999825)
+scale = Vector2(1.0946409, 0.8729839)
+texture = ExtResource("1_oabld")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=231016610]
+zoom = Vector2(0.3, 0.3)
